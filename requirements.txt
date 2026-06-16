@@ -1,0 +1,2 @@
+# Este proyecto usa solo la biblioteca estandar de Python 3.
+# No requiere instalar dependencias externas.
